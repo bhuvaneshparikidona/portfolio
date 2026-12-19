@@ -4,259 +4,322 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Bhuvaneswar Naidu | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Bhuvaneswar Naidu, a Java and .NET full stack developer working with Angular, MySQL and SQL Server.">
 
-    <style>
-        /* Add this to your style.css or in a <style> tag in the <head> */
-        #typing-text {
-            /* Style this element as needed */
-            /* For example: */
-            font-size: 24px;
-            font-weight: bold;
-            color: #fff;
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <img src="mylogo.png" class="logo">
-                <ul id="sidemenu">
-                    <li><a href="#header"><strong>Home</strong></a></li>
-                    <li><a href="#about"><strong>About</strong></a></li>
-                    <li><a href="#projects"><strong>Projects</strong></a></li>
-                    <li><a href="#contact"><strong>Contact</strong></a></li>
-                    <i class="fas fa-times" onclick="closemenu()"></i>
-                </ul>
-                <i class="fas fa-bars" onclick="openmenu()"></i>
-            </nav>
 
-            <div class="header-text">
-                <p id="typing-text"></p>
-                <h1>Hi, This is<span><pre>Bhuvaneswar Naidu</pre></span> <br>from <span>India</span></h1>
+    <header class="site-header" id="home">
+        <nav class="nav container" aria-label="Main">
+            <a href="#home" class="brand" aria-label="Home">
+                <img src="mylogo.png" alt="Bhuvaneswar Naidu logo" class="logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidemenu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul id="sidemenu" class="menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero container">
+            <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>Programmer Analyst Trainee at Cognizant</p>
+            <h1 class="hero-name">Bhuvaneswar<br>Naidu</h1>
+            <p class="hero-role"><span id="typing-text" aria-live="off">Full Stack Developer</span><span class="cursor" aria-hidden="true"></span></p>
+            <p class="hero-intro">
+                I build web applications with Java, .NET and Angular, backed by MySQL and SQL Server.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View projects</a>
+                <a href="Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Download CV</a>
             </div>
-        </div>
-    </div>
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="BhuvanPic.jpg">
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container about">
+                <div class="about-photo">
+                    <img src="BhuvanPic.jpg" alt="Portrait of Bhuvaneswar Naidu">
                 </div>
-                <div class="about-col-2">
-                    <h1 class="sub-title">About <span>Me</span> </h1>
-                    <br>
+                <div class="about-text">
+                    <h2 class="section-title">About me</h2>
                     <p>
-                        I'm a versatile Full Stack Developer who specializes in creating efficient, scalable solutions and
-                        crafting seamless, user-friendly experiences.
-                        With a commitment to continuous learning and a knack for tackling new challenges,
-                        I'm always ready to bring innovative ideas to life.
-                        Let's collaborate and build something extraordinary together!
+                        I'm a full stack developer with hands-on experience in both the Java and .NET ecosystems.
+                        I enjoy turning requirements into clean, working features, from the Angular screen
+                        a user sees to the database underneath it.
                     </p>
-                    <br>
-
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')"><strong>Skills</strong></p>
-                        <p class="tab-links" onclick="opentab('education')"><strong>Education</strong></p>
-                        <p class="tab-links" onclick="opentab('certifications')"><strong>Certifications</strong></p>
-                    </div>
-
-                    <div class="tab-contents active-tab" id="skills" style="min-height: 300px;">
-                        <ul>
-                            <li><span><strong>Java Standard Edition</strong></span><br>Programming language for building
-                                applications</li>
-                            <li><span><strong>Advanced Java</strong></span><br>JDBC, JEE, Servlets</li>
-                            <li><span><strong>Front End Technologies</strong></span><br>HTML, CSS, JavaScript</li>
-                            <li><span><strong>MySQL</strong></span><br>Relational Database Management System</li>
-                            <li><span><strong>Hibernate</strong></span><br>Framework for mapping Java objects to database
-                                tables</li>
-                            <li><span><strong>Spring</strong></span><br>Framework for building enterprise applications</li>
-                        </ul>
-                    </div>
-
-                    <div class="tab-contents" id="education" style="min-height: 300px;">
-                        <ul>
-                            <li><span><em>2020 - 2024</em></span><br><strong>Bachelor of Technology</strong> <strong>|</strong> CSE
-                            <br> PVKK Institute of Technology, Anantapuram <br>GPA: 79 / 100</li>
-
-                            <li><span><em>2018 - 2020</em></span><br><strong>Board of Intermediate, AP</strong> <strong>|</strong> MPC
-                               <br>  Sri chaitanya Junior College, Tirupati<br>GPA: 82 / 100</li>
-
-                            <li><span><em>2017 - 2018</em></span><br><strong>Secondary School Education, AP</strong> <br>
-                                Sri Nagarjuna E.M High School, Nambulipulikunta <br>  CGPA: 9.7 / 10
-                               </li>
-                        </ul>
-                    </div>
-
-                    <div class="tab-contents" id="certifications" style="min-height: 300px;">
-                        <ul>
-                            <li><span><strong>Full Stack Web Development</strong></span><br>Tap Academy, Bengaluru</li>
-                            <li><span><strong>Python Programming for Everybody</strong></span><br>Coursera</li>
-                            <li><span><strong>Java Programming</strong></span><br>Digibrains Academy, Anantapuram</li>
-                        </ul>
-                    </div>
+                    <p>
+                        I spent a year as a Software Developer Intern at Infosys and now work as a
+                        Programmer Analyst Trainee at Cognizant. I like learning new tools and I'm always open to
+                        collaborating on interesting projects.
+                    </p>
                 </div>
             </div>
-        </div>
-    </div>
-    <div id="projects">
-        <div class="container">
-            <h2 class="sub-title"><span>My</span> Projects</h2>
-            <div class="projects-list">
-                <div>
-                    <i class="fas fa-code"></i>
-                    <h2><strong>To-Do List</strong></h2>
-                    <p>
-                        A simple yet effective to-do list application allowing users to create, update, and delete tasks for
-                        efficient task management.
-                        Ideal for keeping track of daily responsibilities.
-                    </p>
-                    <a href="https://bhuvaneshparikidona.github.io/todolist.github.io/" target="_blank"><button>link</button></a>
-                </div>
+        </section>
 
-                <div>
-                    <i class="fas fa-code"></i>
-                    <h2><strong>Portfolio Website</strong></h2>
-                    <p>
-                        A modern portfolio website showcasing personal projects, skills, and projects.
-                        Features include responsive design, easy navigation, and an interactive project gallery for
-                        potential employers and clients to explore.
-                    </p>
-                    <a href="https://github.com/bhuvaneshparikidona" target="_blank"><button>link</button></a>
-                </div>
-
-                <div>
-                    <i class="fas fa-code"></i>
-                    <h2><strong>Food Application</strong></h2>
-                    <p>
-                        A comprehensive food app that allows users to browse, search, and order from a variety of
-                        restaurants.
-                        Features include real-time menu updates, order tracking, and personalized recommendations for a
-                        seamless dining experience.
-                    </p>
-                    <a href="https://github.com/bhuvaneshparikidona" target="_blank"><button>link</button></a>
-                </div>
-
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <ol class="timeline">
+                    <li class="timeline-item current">
+                        <p class="timeline-date">Aug 2026 – Present</p>
+                        <h3>Programmer Analyst Trainee</h3>
+                        <p class="timeline-org">Cognizant, Coimbatore</p>
+                        <p>Working on full stack development with .NET, Angular and SQL Server.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="timeline-date">Jul 2025 – Jul 2026</p>
+                        <h3>Software Developer Intern</h3>
+                        <p class="timeline-org">Infosys Limited, Mangalore DC</p>
+                        <p>Worked on full stack development as part of the Mangalore Development Center team.</p>
+                        <!-- Tip: add one or two specific things you built or fixed here. -->
+                    </li>
+                </ol>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact <span>Me</span></h1> <br>
-                    <pre> <i class="fas fa-google"></i>thebhuvannaidu@gmail.com</pre>
-                   <!-- <p> <i class="fas fa-phone-square-alt"></i>+91-6300706692</p> -->
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3>Backend</h3>
+                        <ul class="chips">
+                            <li>Java SE</li>
+                            <li>JDBC, JEE, Servlets</li>
+                            <li>Spring Boot</li>
+                            <li>Hibernate</li>
+                            <li>C#, ASP.NET Core</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Frontend</h3>
+                        <ul class="chips">
+                            <li>Angular</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Databases</h3>
+                        <ul class="chips">
+                            <li>MySQL</li>
+                            <li>SQL Server</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-list">
+
+                    <article class="project-card">
+                        <i class="fas fa-list-check project-icon" aria-hidden="true"></i>
+                        <h3>To-Do List</h3>
+                        <p>A task app where you can add, update and delete tasks to keep track of daily work.</p>
+                        <a href="https://bhuvaneshparikidona.github.io/todolist.github.io/" target="_blank" rel="noopener" class="project-link">View project</a>
+                    </article>
+
+                    <article class="project-card">
+                        <i class="fas fa-laptop-code project-icon" aria-hidden="true"></i>
+                        <h3>Portfolio Website</h3>
+                        <p>This site: a responsive portfolio with a project gallery, a contact form and a downloadable CV.</p>
+                        <a href="https://github.com/bhuvaneshparikidona" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
+                    </article>
+
+                    <article class="project-card">
+                        <i class="fas fa-utensils project-icon" aria-hidden="true"></i>
+                        <h3>Food Application</h3>
+                        <p>A food ordering app where users can browse restaurants, search menus and place orders.</p>
+                        <a href="https://github.com/bhuvaneshparikidona" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education and certifications -->
+        <section class="section" id="education">
+            <div class="container two-col">
+                <div>
+                    <h2 class="section-title">Education</h2>
+                    <ul class="record-list">
+                        <li>
+                            <p class="record-date">2020 – 2024</p>
+                            <h3>B.Tech, Computer Science and Engineering</h3>
+                            <p>PVKK Institute of Technology, Anantapuram</p>
+                            <p class="record-score">Score: 79 / 100</p>
+                        </li>
+                        <li>
+                            <p class="record-date">2018 – 2020</p>
+                            <h3>Intermediate (MPC), Board of Intermediate, AP</h3>
+                            <p>Sri Chaitanya Junior College, Tirupati</p>
+                            <p class="record-score">Score: 82 / 100</p>
+                        </li>
+                        <li>
+                            <p class="record-date">2017 – 2018</p>
+                            <h3>Secondary School Education, AP</h3>
+                            <p>Sri Nagarjuna E.M High School, Nambulipulikunta</p>
+                            <p class="record-score">CGPA: 9.7 / 10</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="certifications">
+                    <h2 class="section-title">Certifications</h2>
+                    <ul class="record-list">
+                        <li>
+                            <h3>Claude Certified Architect</h3>
+                            <p>Anthropic</p>
+                        </li>
+                        <li>
+                            <h3>.NET Full Stack Development</h3>
+                            <p>upGrad</p>
+                        </li>
+                        <li>
+                            <h3>Java Full Stack Development</h3>
+                            <p>Tap Academy, Bengaluru</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container two-col">
+                <div class="contact-info">
+                    <h2 class="section-title">Get in touch</h2>
+                    <p>Have a project or an opportunity in mind? Send a message and I'll get back to you.</p>
+                    <a class="contact-email" href="mailto:thebhuvannaidu@gmail.com">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>thebhuvannaidu@gmail.com
+                    </a>
                     <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/parikidonabhuvaneswarnaidu" target="_blank"><i
-                                class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/bhuvaneshparikidona" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.instagram.com/bhuvaneshparikidona" target="_blank"><i
-                                class="fab fa-instagram"></i></a>
-                        <!-- <a href="https://x.com/BhuvanNaiduOffl" target="_blank"><i class="fab fa-twitter-square"></i></a> -->
-                        <a href="Resume.pdf" target="_blank" class="btn btn2">Download CV</a>
-                        <br>
-                        <br>
-                        <br><br>
-                        <br>
+                        <a href="https://www.linkedin.com/in/parikidonabhuvaneswarnaidu" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/bhuvaneshparikidona" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/bhuvaneshparikidona" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
-               <center> <h2>Lets Connect !</h2></center>
 
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                        <button type="Submit" class="btn btn2">Submit</button>
+                <div class="contact-form">
+                    <form name="submit-to-google-sheet" id="contactForm">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="Name" required>
 
+                        <label for="email">Your email</label>
+                        <input type="email" id="email" name="Email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="Message" rows="6" required></textarea>
+
+                        <button type="submit" class="btn btn-primary" id="sendBtn">Send message</button>
                     </form>
-                    <span id="msg"></span>
+                    <p id="msg" role="status" aria-live="polite"></p>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div class="copyright">
-       <strong> <p>&copy; 2025 Bhuvaneswar Naidu. All rights reserved.</p></strong>
+    </main>
 
-    </div>
-
-
+    <footer class="footer">
+        <p>&copy; 2026 Bhuvaneswar Naidu. All rights reserved.</p>
+    </footer>
 
     <script>
-        function opentab(tabname) {
-            var tablinks = document.getElementsByClassName("tab-links");
-            var tabcontents = document.getElementsByClassName("tab-contents");
+        // Mobile menu
+        const menu = document.getElementById("sidemenu");
+        const toggle = document.getElementById("menuToggle");
 
-            for (var tablink of tablinks) {
-                tablink.classList.remove("active-link");
-            }
-            for (var tabcontent of tabcontents) {
-                tabcontent.classList.remove("active-tab");
-            }
-
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
+        function setMenu(open) {
+            menu.classList.toggle("open", open);
+            toggle.setAttribute("aria-expanded", String(open));
+            toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+            toggle.innerHTML = open ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
         }
+
+        toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+        menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+        document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
     </script>
 
     <script>
-        var sidemenu = document.getElementById("sidemenu")
+        // Contact form -> Google Sheet
+        const scriptURL = "https://script.google.com/macros/s/AKfycbynyNv6NIUG7cim1LbRhgg4oudYvaCPWzMssk5VFsi6xqHEXSx7W0-EloNi-Nw6OPyO0w/exec";
+        const form = document.getElementById("contactForm");
+        const msg = document.getElementById("msg");
+        const sendBtn = document.getElementById("sendBtn");
 
-        function openmenu() {
-            sidemenu.style.right = "0";
-        }
+        form.addEventListener("submit", e => {
+            e.preventDefault();
+            sendBtn.disabled = true;
+            sendBtn.textContent = "Sending...";
+            msg.className = "";
 
-        function closemenu() {
-            sidemenu.style.right = "-200px";
-        }
-    </script>
-    <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbynyNv6NIUG7cim1LbRhgg4oudYvaCPWzMssk5VFsi6xqHEXSx7W0-EloNi-Nw6OPyO0w/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-
-        form.addEventListener('submit', e => {
-            e.preventDefault()
-            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-                .then(response => {
-                    msg.innerHTML = "Message sent successfully"
-                    setTimeout(function () {
-                        msg.innerHTML = ""
-                    }, 9000)
-                    form.reset()
+            fetch(scriptURL, { method: "POST", body: new FormData(form) })
+                .then(() => {
+                    msg.textContent = "Message sent. Thank you!";
+                    msg.className = "ok";
+                    form.reset();
                 })
-                .catch(error => console.error('Error!', error.message))
-        })
+                .catch(() => {
+                    msg.textContent = "Message not sent. Please try again or email me directly.";
+                    msg.className = "error";
+                })
+                .finally(() => {
+                    sendBtn.disabled = false;
+                    sendBtn.textContent = "Send message";
+                    setTimeout(() => { msg.textContent = ""; msg.className = ""; }, 9000);
+                });
+        });
     </script>
 
     <script>
-        const textToType = "Full Stack Developer";
-        const typingSpeed = 100; // Adjust for typing speed in milliseconds
-        let charIndex = 0;
-        const typingTextElement = document.getElementById("typing-text");
+        // Typing effect for the role line (skipped if the visitor prefers reduced motion)
+        const roles = ["Java Full Stack Developer", ".NET Full Stack Developer"];
+        const target = document.getElementById("typing-text");
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        function typeText() {
-            if (charIndex < textToType.length) {
-                typingTextElement.textContent += textToType.charAt(charIndex);
-                charIndex++;
-                setTimeout(typeText, typingSpeed);
+        if (!reduce) {
+            let r = 0, c = 0, deleting = false;
+            function tick() {
+                const word = roles[r];
+                target.textContent = word.slice(0, c);
+                let delay = deleting ? 45 : 90;
+
+                if (!deleting && c === word.length) { deleting = true; delay = 1800; }
+                else if (deleting && c === 0) { deleting = false; r = (r + 1) % roles.length; delay = 400; }
+                c += deleting ? -1 : 1;
+                setTimeout(tick, delay);
             }
+            target.textContent = "";
+            tick();
         }
-
-        // Start the typing animation when the page loads
-        window.onload = function() {
-            typeText();
-        };
     </script>
 </body>
 
 </html>
-
